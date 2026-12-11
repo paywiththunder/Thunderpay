@@ -831,7 +831,7 @@ export default function SendCryptoToCashPage() {
                   ) : (
                     filteredBanks.map((bank) => (
                       <button
-                        key={bank.id}
+                        key={`${bank.id}:${bank.code}`}
                         onClick={() => handleBankSelect(bank)}
                         className="w-full p-4 flex items-center gap-3 hover:bg-gray-800/50 transition-colors"
                       >
@@ -843,7 +843,8 @@ export default function SendCryptoToCashPage() {
                         <div className="flex flex-col items-start flex-grow">
                           <span className="text-white font-medium">{bank.name}</span>
                         </div>
-                        {selectedBank?.id === bank.id && (
+                        {selectedBank?.id === bank.id &&
+                          selectedBank.code === bank.code && (
                           <HiCheckCircle className="w-5 h-5 text-blue-500 flex-shrink-0" />
                         )}
                       </button>

@@ -204,7 +204,7 @@ export default function CryptoPage() {
                     <p className="font-bold text-lg leading-tight">Pay Smarter. Pay in Crypto.</p>
                     <p className="text-xs text-blue-100">No Banks. No Hassle. Just Crypto.</p>
                 </div>
-                <Image src={Left} width={170} height={170} alt="Banner Pattern" className="absolute top-0 right-0 object-cover" style={{ width: 'auto', height: 'auto' }} />
+                <Image src={Left} width={170} height={170} alt="Banner Pattern" className="absolute top-0 right-0 object-cover" style={{ width: 'auto', height: 'auto' }} loading="eager" />
             </div>
 
             {/* Tokens Section */}
